@@ -1,11 +1,10 @@
-# Pull requests run the short check; main runs the full check.
+# Pull requests run the short check; dev runs the full check.
 name: ci
 
 on:
   pull_request:
-    types: [opened, synchronize, reopened, labeled]
   push:
-    branches: [main]
+    branches: [dev]
   workflow_dispatch:
 
 permissions: {}
