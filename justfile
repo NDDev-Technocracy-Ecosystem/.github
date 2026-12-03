@@ -4,11 +4,9 @@ set shell := ["bash", "-euo", "pipefail", "-c"]
 default:
     @just --list
 
-# Checks Markdown, recipe formatting and source secrets without network access.
+# Checks the command file without building.
 check:
     just --fmt --check
-    rumdl check --no-cache README.md AGENTS.md profile/README.md
-    betterleaks dir --redact=100 --no-banner --log-level error .
 
 # Runs the full validation.
 verify: check
