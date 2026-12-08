@@ -9,5 +9,4 @@ the existing organization avatar unless the owner explicitly requests a change.
 
 Use short task branches and merge-commit PRs into `dev`. The promotion workflow
 moves `main` forward only after `dev` is green. Before a commit, run
-`contour-harnesses run -- just check`. For workflow changes, run
-`contour-harnesses run -- actionlint`.
+`just check`. For workflow changes, run `actionlint`.
